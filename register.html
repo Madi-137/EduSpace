@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>EduSpace — Регистрация</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="join-body">
+    <div class="top-menu">
+  <button id="menuBtn" class="menu-btn">
+    ☰
+  </button>
+
+  <div id="menuDropdown" class="menu-dropdown">
+    <button id="loginMenuBtn">Войти</button>
+
+    <button id="sessionsMenuBtn">
+      Мои занятия
+    </button>
+
+    <button id="logoutMenuBtn">
+      Выйти
+    </button>
+  </div>
+</div>
+  <div class="join-page">
+    <div class="join-card">
+      <h1 class="join-title">Регистрация</h1>
+      <p class="join-subtitle">Создание аккаунта преподавателя</p>
+
+      <input id="nameInput" class="join-input" type="text" placeholder="Имя преподавателя" />
+      <input id="emailInput" class="join-input" type="email" placeholder="Email" />
+      <input id="passwordInput" class="join-input" type="password" placeholder="Пароль" />
+
+      <button id="registerBtn" class="primary-btn">Зарегистрироваться</button>
+
+      <p class="error-text" id="errorText"></p>
+
+      <p>
+        Уже есть аккаунт?
+        <a href="login.html">Войти</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/register.js"></script>
+  <script src="js/top-menu.js"></script>
+</body>
+</html>

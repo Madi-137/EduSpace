@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>EduSpace</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f4f6;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      min-height: 100vh;
+    }
+
+    .home-card {
+      width: 560px;
+      background: white;
+      border-radius: 28px;
+      padding: 56px 64px;
+      box-shadow: 0 16px 38px rgba(0,0,0,0.10);
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 42px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #111827;
+    }
+
+    .subtitle {
+      color: #6b7280;
+      font-size: 15px;
+      line-height: 1.5;
+      margin-bottom: 42px;
+    }
+
+    .actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+    .login-icon {
+  background: #111827;
+}
+
+    .action-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      color: #111827;
+      transition: 0.2s ease;
+    }
+
+    .action-item:hover {
+      transform: translateY(-3px);
+    }
+
+    .action-icon {
+      width: 74px;
+      height: 74px;
+
+      border-radius: 22px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      font-size: 30px;
+      color: white;
+
+      margin-bottom: 10px;
+
+      box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+    }
+
+    .create-icon {
+      background: #f97316;
+    }
+
+    .join-icon {
+      background: #2563eb;
+    }
+
+    .action-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .action-desc {
+      font-size: 12px;
+      color: #6b7280;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-menu">
+  <button id="menuBtn" class="menu-btn">
+    ☰
+  </button>
+
+  <div id="menuDropdown" class="menu-dropdown">
+    <button id="loginMenuBtn">Войти</button>
+
+    <button id="sessionsMenuBtn">
+      Мои занятия
+    </button>
+
+    <button id="logoutMenuBtn">
+      Выйти
+    </button>
+  </div>
+</div>
+
+  <div class="home-card">
+    <div class="logo">EduSpace</div>
+
+    <div class="subtitle">
+      Платформа дистанционного обучения
+      с интерактивной визуальной аудиторией
+      и видеоконференциями.
+    </div>
+
+    <div class="actions">
+
+      <a href="create.html" class="action-item">
+        <div class="action-icon create-icon">
+          📹
+        </div>
+
+        <div class="action-title">
+          Создать
+        </div>
+
+        <div class="action-desc">
+          Новая конференция
+        </div>
+      </a>
+
+      <a href="join.html" class="action-item">
+        <div class="action-icon join-icon">
+          ➕
+        </div>
+
+        <div class="action-title">
+          Подключиться
+        </div>
+
+        <div class="action-desc">
+          Войти в комнату
+        </div>
+      </a>
+
+      <a href="login.html" class="action-item">
+  <div class="action-icon login-icon">
+    👤
+  </div>
+
+  <div class="action-title">
+    Войти
+  </div>
+</a>
+
+    </div>
+  </div>
+  <script src="js/top-menu.js"></script>
+</body>
+</html>

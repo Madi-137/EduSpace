@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSpace — Подключение</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="join-body">
+
+  <div class="top-menu">
+    <button id="menuBtn" class="menu-btn">
+      ☰
+    </button>
+
+    <div id="menuDropdown" class="menu-dropdown">
+      <button id="loginMenuBtn">Войти</button>
+
+      <button id="sessionsMenuBtn">
+        Мои занятия
+      </button>
+
+      <button id="logoutMenuBtn">
+        Выйти
+      </button>
+    </div>
+  </div>
+
+  <div class="join-page">
+    <div class="join-card">
+
+      <h1 class="join-title">
+        Подключение
+      </h1>
+
+      <p class="join-subtitle">
+        Введите имя и ссылку на конференцию
+      </p>
+
+      <input
+        id="studentName"
+        class="join-input"
+        type="text"
+        placeholder="Ваше имя"
+      />
+
+      <input
+        id="roomUrl"
+        class="join-input"
+        type="text"
+        placeholder="Ссылка на конференцию"
+      />
+
+      <button
+        id="joinRoomBtn"
+        class="primary-btn"
+      >
+        Подключиться
+      </button>
+
+      <p
+        id="joinError"
+        class="error-text"
+      ></p>
+
+    </div>
+  </div>
+
+  <script>
+    const studentNameInput =
+      document.getElementById("studentName");
+
+    const roomUrlInput =
+      document.getElementById("roomUrl");
+
+    const joinRoomBtn =
+      document.getElementById("joinRoomBtn");
+
+    const joinError =
+      document.getElementById("joinError");
+
+    joinRoomBtn?.addEventListener("click", () => {
+      const username =
+        studentNameInput.value.trim();
+
+      const roomUrl =
+        roomUrlInput.value.trim();
+
+      if (!username) {
+        joinError.textContent =
+          "Введите имя";
+        return;
+      }
+
+      if (!roomUrl) {
+        joinError.textContent =
+          "Введите ссылку на комнату";
+        return;
+      }
+
+      localStorage.setItem(
+        "username",
+        username
+      );
+
+      localStorage.setItem(
+        "roomUrl",
+        roomUrl
+      );
+
+      localStorage.setItem(
+        "role",
+        "student"
+      );
+
+      window.location.href =
+        "conference.html";
+    });
+  </script>
+
+  <script src="js/top-menu.js"></script>
+
+</body>
+</html>

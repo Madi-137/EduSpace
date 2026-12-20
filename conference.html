@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSpace — Конференция</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="left-column">
+      <div class="stage-mode-controls">
+        <button id="showAudienceBtn" class="secondary-btn">Аудитория</button>
+        <button id="showSpeakerBtn" class="secondary-btn">Спикер</button>
+        <button id="showScreenBtn" class="secondary-btn">Экран</button>
+      </div>
+
+      <div id="mainStage" class="main-stage"></div>
+      
+      <button id="toggleSidebarBtn" class="sidebar-toggle">
+        >
+      </button>
+
+      <div class="bottom-controls">
+        <button id="micBtn" class="control-btn">🎤</button>
+
+        <button id="camBtn" class="control-btn">📷</button>
+
+        <button id="shareScreenBtn" class="control-btn">
+          🖥
+        </button>
+
+        <button id="raiseHandBtn" class="control-btn">
+          ✋
+        </button>
+
+        <button id="leaveBtn" class="danger-control-btn">
+          📞
+        </button>
+
+        <button id="endConferenceBtn" class="end-control-btn">
+          ⛔
+        </button>
+
+        <button id="recordBtn" class="control-btn">
+          ⏺
+        </button>
+      </div>
+    </div>
+
+    <div class="right-column">
+      <div id="sidePanel" class="side-panel"></div>
+
+      <div id="chatBox" class="chat-box">
+        <div id="messages" class="messages"></div>
+
+        <div class="chat-input-row">
+          <input
+            id="chatInput"
+            class="chat-input"
+            type="text"
+            placeholder="Введите сообщение"
+          />
+          <button id="sendBtn" class="primary-btn">Отправить</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/@daily-co/daily-js"></script>
+  <script src="js/audience.js"></script>
+  <script src="js/conference.js"></script>
+  <div id="notificationContainer"></div>
+</body>
+</html>

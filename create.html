@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSpace — Создание комнаты</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="join-body">
+  <div class="top-menu">
+    <button id="menuBtn" class="menu-btn">
+      ☰
+    </button>
+
+    <div id="menuDropdown" class="menu-dropdown">
+      <button id="loginMenuBtn">Войти</button>
+
+      <button id="sessionsMenuBtn">
+        Мои занятия
+      </button>
+
+      <button id="logoutMenuBtn">
+        Выйти
+      </button>
+    </div>
+  </div>
+
+  <div class="join-page">
+    <div class="join-card">
+      <h1 class="join-title">Создание комнаты</h1>
+      <p class="join-subtitle">Создайте новую конференцию</p>
+
+      <input id="teacherName" class="join-input" type="text" placeholder="Имя преподавателя" maxlength="40" />
+      <input id="roomName" class="join-input" type="text" placeholder="Название комнаты (необязательно)" maxlength="60" />
+
+      <button id="createRoomBtn" class="primary-btn">Создать и войти</button>
+      <button id="mySessionsBtn" class="secondary-btn">Мои занятия</button>
+      <div id="roomInfo" style="margin-top:15px; display:none;">
+        <input id="roomLink" class="join-input" readonly />
+        <button id="copyBtn" class="secondary-btn">Копировать ссылку</button>
+      </div>
+      <p id="createStatus" class="error-text"></p>
+    </div>
+  </div>
+
+  <script src="js/create.js"></script>
+  <script src="js/top-menu.js"></script>
+</body>
+</html>

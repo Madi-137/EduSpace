@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>EduSpace — Мои занятия</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    .sessions-page {
+      padding: 32px;
+    }
+
+    .sessions-title {
+      margin-bottom: 24px;
+    }
+
+    .sessions-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .sessions-table th,
+    .sessions-table td {
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: left;
+    }
+
+    .sessions-table th {
+      background: #f3f4f6;
+    }
+
+    .open-link {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+    <div class="top-menu">
+  <button id="menuBtn" class="menu-btn">
+    ☰
+  </button>
+
+  <div id="menuDropdown" class="menu-dropdown">
+    <button id="loginMenuBtn">Войти</button>
+
+    <button id="sessionsMenuBtn">
+      Мои занятия
+    </button>
+
+    <button id="logoutMenuBtn">
+      Выйти
+    </button>
+  </div>
+</div>
+  <div class="sessions-page">
+    <h1 class="sessions-title">Мои занятия</h1>
+
+    <table class="sessions-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Название комнаты</th>
+          <th>Количество участников</th>
+          <th>Дата</th>
+          <th>Видеозапись конференции</th>
+        </tr>
+      </thead>
+
+      <tbody id="sessionsBody"></tbody>
+    </table>
+  </div>
+
+  <script src="js/my-sessions.js"></script>
+  <script src="js/top-menu.js"></script>
+</body>
+</html>
